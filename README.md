@@ -1,5 +1,7 @@
 # Bank Customer Churn Prediction
 
+<img src="https://www.kaggle.com/code/sriharshaeedala/bank-customer-churn-analysis-prediction" width=1000 />
+
 Predict which bank customers will leave the bank in the next 3 months, using classic machine learning and neural networks (scikit-learn, Keras, TensorFlow, and a from-scratch NumPy implementation).
 
 > Project 01 of the 42 *Intro to Neural Networks* module.
